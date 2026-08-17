@@ -1,0 +1,15 @@
+{
+  "milestone": "day-01",
+  "team": "杨涛 王艺博",
+  "members": [
+    "杨涛",
+    "王艺博"
+  ],
+  "repository_url": "创建 GitHub 仓库后填入，如 https://github.com/<用户名>/ai-camp-2026-d1-杨涛-王艺博",
+  "run_command": "python train.py",
+  "test_command": "python -m unittest discover -s tests -v",
+  "report": "report.md",
+  "presentation": "presentation.pptx",
+  "presentation_minutes": 3,
+  "student_confirmed_no_secrets": false
+}
